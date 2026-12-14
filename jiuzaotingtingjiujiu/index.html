@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久澡婷婷久久婷婷_洁净洗护生活指南_衣物护理与居家清洁灵感</title>
+<meta name="description" content="久澡婷婷久久婷婷，记录洁净洗护生活方式：从衣物洗涤、家居清洁到洗护好物与四季养护心得，分享可信赖的居家清洁方法与温柔生活美学。">
+<meta name="keywords" content="久澡婷婷久久婷婷,洁净洗护,衣物护理,居家清洁,洗护好物">
+<meta name="author" content="久澡婷婷久久婷婷">
+<meta name="theme-color" content="#2a5f7f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2a5f7f;
+  --brand-deep:#1b3f55;
+  --brand-light:#e8f2f7;
+  --accent:#d98e5a;
+  --accent-soft:#fbf0e6;
+  --ink:#20313b;
+  --ink-soft:#54707d;
+  --line:#d6e3ea;
+  --bg:#f6fafc;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,63,85,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#dcecf4;font-size:.82rem;letter-spacing:.04em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar a{color:#fff}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo .dot{
+  width:32px;height:32px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#8fc6dd,var(--brand));
+  box-shadow:0 0 0 4px var(--brand-light);
+  display:inline-grid;place-items:center;color:#fff;font-size:.85rem;
+}
+.nav-links{display:flex;gap:.25rem;list-style:none;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.45rem .7rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-deep)}
+.menu-btn{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:180px;padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;
+  background:var(--white);color:var(--ink);font-size:.88rem;transition:.25s;
+}
+.search-box input:focus{width:220px;border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(217,142,90,.22),transparent 46%),
+    radial-gradient(circle at 12% 82%,rgba(42,95,127,.18),transparent 52%),
+    linear-gradient(160deg,#eef6fa,#f9fcfd 60%,#fdf6f0);
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:4.5rem 0 4rem;
+}
+.hero-tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand);
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .9rem;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.85rem);
+  line-height:1.3;font-weight:800;color:var(--brand-deep);letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);border-bottom:4px solid rgba(217,142,90,.28)}
+.hero p.lead{margin-top:1.2rem;color:var(--ink-soft);font-size:1.02rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(42,95,127,.26)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:var(--white);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  font-size:.8rem;color:var(--ink-soft);border:1px solid var(--line);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1.05rem}
+
+/* 数据条 */
+.stats{background:var(--white);border-block:1px solid var(--line)}
+.stats .wrap{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;text-align:center;
+}
+.stats b{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:.02em}
+.stats span{font-size:.82rem;color:var(--ink-soft)}
+
+/* 通用 section */
+section{padding:4rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.4rem}
+.sec-kicker{
+  font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;
+  display:block;margin-bottom:.6rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep);line-height:1.35}
+.sec-head p{margin-top:.8rem;color:var(--ink-soft)}
+
+/* 分类标签筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.3s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd6e3}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card .meta{font-size:.74rem;letter-spacing:.1em;color:var(--accent);font-weight:700}
+.card h3{font-size:1.06rem;color:var(--brand-deep);line-height:1.45}
+.card p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.5rem;font-size:.8rem;color:var(--ink-soft)}
+.like-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.28rem .7rem;font-size:.78rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b56a34}
+
+/* 专栏 + 侧栏 */
+.split{display:grid;grid-template-columns:1.55fr 1fr;gap:2rem;align-items:start}
+.article-list{display:flex;flex-direction:column;gap:1.2rem}
+.article-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.2rem;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:.28s;
+}
+.article-item:hover{box-shadow:var(--shadow);border-color:#c3dae6}
+.article-item img{aspect-ratio:1/1;object-fit:cover;border-radius:10px;width:100%}
+.article-item h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.35rem}
+.article-item p{font-size:.86rem;color:var(--ink-soft)}
+.article-item .meta{font-size:.74rem;color:var(--accent);letter-spacing:.08em;margin-bottom:.3rem;font-weight:700}
+.side{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;margin-bottom:1.4rem;
+}
+.side h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.9rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.side ul{list-style:none;display:flex;flex-direction:column;gap:.65rem}
+.side ul a{font-size:.88rem;color:var(--ink-soft);display:flex;gap:.5rem}
+.side ul a:hover{color:var(--brand)}
+.side ul a::before{content:"◆";color:var(--accent);font-size:.6rem;line-height:1.9}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tags span{
+  font-size:.78rem;background:var(--brand-light);color:var(--brand-deep);
+  padding:.28rem .7rem;border-radius:999px;
+}
+.quote{
+  background:linear-gradient(150deg,var(--brand),var(--brand-deep));color:#e8f3f9;
+  border-radius:var(--radius);padding:1.6rem;
+}
+.quote p{font-size:.92rem;line-height:1.9}
+.quote small{display:block;margin-top:.8rem;color:#a7c9db;letter-spacing:.1em}
+
+/* 好物清单 */
+.goods{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.good{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;transition:.28s;
+}
+.good:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.good img{aspect-ratio:1/1;object-fit:cover;border-radius:12px;margin-bottom:.9rem}
+.good h3{font-size:.96rem;color:var(--brand-deep)}
+.good p{font-size:.82rem;color:var(--ink-soft);margin-top:.35rem}
+.good .save{
+  margin-top:.8rem;display:inline-flex;align-items:center;gap:.35rem;
+  font-size:.78rem;border:1px solid var(--line);background:var(--white);
+  border-radius:999px;padding:.28rem .75rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.good .save.saved{background:var(--accent-soft);border-color:var(--accent);color:#b56a34}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:flex;flex-direction:column;gap:1.6rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-2.02rem;top:.35rem;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+.tl-item strong{color:var(--brand-deep);display:block;font-size:.95rem}
+.tl-item span{font-size:.78rem;color:var(--accent);letter-spacing:.08em}
+.tl-item p{font-size:.88rem;color:var(--ink-soft);margin-top:.3rem}
+
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.95rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .arrow{transition:.3s;color:var(--accent)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{padding-bottom:1.1rem;font-size:.88rem;color:var(--ink-soft)}
+
+/* 订阅 */
+.cta{
+  background:linear-gradient(135deg,#e9f3f8,#fdf4ec);
+  border-block:1px solid var(--line);
+}
+.cta .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;padding:3.4rem 0}
+.cta h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-deep);line-height:1.4}
+.cta p{color:var(--ink-soft);margin-top:.7rem;font-size:.92rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:180px;padding:.8rem 1.1rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;background:var(--white);
+}
+.sub-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.form-note{font-size:.78rem;color:var(--ink-soft);margin-top:.6rem;min-height:1.2em}
+
+/* 页脚 */
+footer{background:var(--brand-deep);color:#bcd6e3;padding:3rem 0 1.6rem;font-size:.86rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.06em}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+footer a{color:#a9c9da}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.78rem;color:#8fb3c6}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.3s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.85rem;opacity:0;visibility:hidden;transition:.3s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:3.4rem 0}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .goods{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta .wrap{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav{flex-wrap:wrap}
+  .menu-btn{display:inline-block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    gap:.15rem;padding:.6rem 0 .3rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .8rem}
+  .search-box{width:100%;order:3}
+  .search-box input,.search-box input:focus{width:100%}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:1fr}
+  .article-item{grid-template-columns:100px 1fr;gap:.9rem}
+  .goods{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.8rem 0}
+  .hero h1{font-size:1.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>洁净生活 · 从一件衣物开始　久澡婷婷久久婷婷</span>
+    <span>2026 冬季洗护专刊 · <a href="#guide">查看指南</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot">久</span>久澡婷婷久久婷婷</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">品牌简介</a></li>
+      <li><a href="#guide">洗护指南</a></li>
+      <li><a href="#news">洗护资讯</a></li>
+      <li><a href="#goods">好物清单</a></li>
+      <li><a href="#story">养护日志</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索洗护关键词…" aria-label="站内搜索">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="hero-tag">洁净洗护生活方式</span>
+        <h1>久澡婷婷久久婷婷，让每一次洗护都<em>干净而温柔</em></h1>
+        <p class="lead">久澡婷婷久久婷婷关注衣物与居家空间的洁净细节。我们整理了洗涤分类、面料养护、四季收纳与清洁好物的实用经验，把琐碎的洗护日常，变成可以安心交付的生活仪式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">阅读洗护指南 →</a>
+          <a class="btn btn-ghost" href="#goods">挑选洗护好物</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=900&q=70" alt="久澡婷婷久久婷婷整理干净的折叠衣物与洗护用品" loading="eager" width="900" height="675">
+        <div class="hero-badge"><strong>32 篇</strong>真实洗护笔记</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 数据 -->
+  <div class="stats">
+    <div class="wrap">
+      <div><b>2,400+</b><span>家庭洗护样本</span></div>
+      <div><b>68</b><span>面料护理方案</span></div>
+      <div><b>12 季</b><span>四季清洁观察</span></div>
+      <div><b>4.9 分</b><span>读者体验评分</span></div>
+    </div>
+  </div>
+
+  <!-- 品牌简介 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">ABOUT · 品牌简介</span>
+        <h2>久澡婷婷久久婷婷，把洁净做成一种日常修养</h2>
+        <p>我们相信，洁净不只是洗掉污渍，更是对材质、气候与生活节奏的理解。久澡婷婷久久婷婷以普通家庭的真实洗护场景为起点，持续记录衣物与空间的清洁方法。</p>
+      </div>
+      <div class="split">
+        <div>
+          <div class="article-list">
+            <article class="article-item">
+              <img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=400&q=70" alt="久澡婷婷久久婷婷分享的洗衣液与衣物分类洗护场景" loading="lazy" width="400" height="400">
+              <div>
+                <div class="meta">品牌理念</div>
+                <h3>先分类，再洗涤：洁净的秩序感</h3>
+                <p>深浅分色、内外分开、按面料归堆，是久澡婷婷久久婷婷最基础也最有效的一套办法。把步骤做对，洗护的返工率会明显下降。</p>
+              </div>
+            </article>
+            <article class="article-item">
+              <img src="https://images.unsplash.com/photo-1616628188859-7a11abb6fcc9?auto=format&fit=crop&w=400&q=70" alt="久澡婷婷久久婷婷推荐的天然洗衣皂与洗护工具" loading="lazy" width="400" height="400">
+              <div>
+                <div class="meta">材质态度</div>
+                <h3>尊重每一种纤维的脾气</h3>
+                <p>棉麻耐揉、羊毛怕搓、真丝忌碱。久澡婷婷久久婷婷为常见面料分别整理水温、洗涤剂与晾晒方式，减少不必要的损耗。</p>
+              </div>
+            </article>
+            <article class="article-item">
+              <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=400&q=70" alt="久澡婷婷久久婷婷整理的整洁晾衣空间与洗护收纳" loading="lazy" width="400" height="400">
+              <div>
+                <div class="meta">居家空间</div>
+                <h3>让洗护区成为家里最清爽的角落</h3>
+                <p>从洗衣篮通风、洗涤剂收纳到晾晒动线，久澡婷婷久久婷婷用可执行的小改造，让清洁区不再潮湿杂乱。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <aside>
+          <div class="side">
+            <h3>热门洗护标签</h3>
+            <div class="tags">
+              <span>衣物分类</span><span>羊毛养护</span><span>去渍技巧</span>
+              <span>晾晒收纳</span><span>敏感肌友好</span><span>低温洗涤</span>
+              <span>洗衣机清洁</span><span>四季养护</span>
+            </div>
+          </div>
+          <div class="quote">
+            <p>「洁净不是把衣服洗到发白，而是让面料在正确的照顾里，保持原本的手感和寿命。」</p>
+            <small>—— 久澡婷婷久久婷婷 洗护观察手记</small>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 洗护指南 -->
+  <section id="guide" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">GUIDE · 洗护指南</span>
+        <h2>按场景选择你的洗护方案</h2>
+        <p>点击标签筛选不同洗护场景。久澡婷婷久久婷婷把复杂步骤拆成可执行的小节，第一次操作也能顺利完成。</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="wash">日常洗涤</button>
+        <button class="chip" data-filter="fabric">面料养护</button>
+        <button class="chip" data-filter="stain">局部去渍</button>
+        <button class="chip" data-filter="store">收纳晾晒</button>
+      </div>
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="wash">
+          <img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=600&q=70" alt="分类放置的浅色衣物与深色衣物洗涤准备" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="meta">日常洗涤</span>
+            <h3>深浅分色洗涤的三条判断线</h3>
+            <p>新衣先单独过水，深色与浅色分开，掉色风险高的单品用冷水短时程序，能显著降低串色概率。</p>
+            <div class="card-foot"><span>久澡婷婷久久婷婷</span><button class="like-btn" data-like>♡ 128</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="fabric">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=70" alt="久澡婷婷久久婷婷展示的棉质针织衣物平铺养护" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="meta">面料养护</span>
+            <h3>棉针织洗后不变形的细节</h3>
+            <p>洗涤袋、低速脱水、平铺阴干，这三步能保住领口和肩线。久澡婷婷久久婷婷建议避免悬挂湿衣。</p>
+            <div class="card-foot"><span>久澡婷婷久久婷婷</span><button class="like-btn" data-like>♡ 96</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="stain">
+          <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=600&q=70" alt="久澡婷婷久久婷婷演示的衣物局部污渍清洁处理" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="meta">局部去渍</span>
+            <h3>领口袖口的预处理顺序</h3>
+            <p>干衣状态下先涂少量洗涤剂静置，再入水常规洗涤；油渍先吸附后处理，避免扩散到更大范围。</p>
+            <div class="card-foot"><span>久澡婷婷久久婷婷</span><button class="like-btn" data-like>♡ 174</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="store">
+          <img src="https://images.unsplash.com/photo-1592595896616-c37162298647?auto=format&fit=crop&w=600&q=70" alt="久澡婷婷久久婷婷整理的衣物折叠与收纳抽屉" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="meta">收纳晾晒</span>
+            <h3>换季收纳前的最后一道检查</h3>
+            <p>彻底干燥再折叠，樟脑类用品与衣物保持距离，棉麻与羊毛分层收纳，减少压痕与异味。</p>
+            <div class="card-foot"><span>久澡婷婷久久婷婷</span><button class="like-btn" data-like>♡ 83</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="wash">
+          <img src="https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format&fit=crop&w=600&q=70" alt="久澡婷婷久久婷婷介绍的洗衣机筒清洁流程" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="meta">日常洗涤</span>
+            <h3>洗衣机也需要定期洗护</h3>
+            <p>每月一次筒清洁程序，门封圈擦干保持通风，洗涤剂盒拆洗晾干，能有效改善衣物异味来源。</p>
+            <div class="card-foot"><span>久澡婷婷久久婷婷</span><button class="like-btn" data-like>♡ 211</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="fabric">
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=600&q=70" alt="久澡婷婷久久婷婷分享的羊毛织物平铺护理场景" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="meta">面料养护</span>
+            <h3>羊毛衫的低温手洗节奏</h3>
+            <p>水温控制在手温以下，使用中性洗剂，轻压不搓揉。漂洗后卷起吸走水分，再平铺整形阴干。</p>
+            <div class="card-foot"><span>久澡婷婷久久婷婷</span><button class="like-btn" data-like>♡ 142</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">NEWS · 洗护资讯</span>
+        <h2>这个冬天，洗护行业在关注什么</h2>
+        <p>久澡婷婷久久婷婷整理了近期与家庭洗护相关的产品趋势与消费观察，帮助你更理性地挑选洗涤用品。</p>
+      </div>
+      <div class="split">
+        <div class="timeline">
+          <div class="tl-item">
+            <span>2026.11 · 产品趋势</span>
+            <strong>浓缩型洗涤剂回到家庭采购清单</strong>
+            <p>低泡、易漂洗的浓缩配方受到关注。久澡婷婷久久婷婷提醒，浓缩并不意味着加量，按说明减量使用反而更省水。</p>
+          </div>
+          <div class="tl-item">
+            <span>2026.10 · 消费观察</span>
+            <strong>敏感肌家庭更看重成分透明</strong>
+            <p>越来越多家庭开始查看洗涤用品成分标注，优先选择无荧光增白剂、香精克制的产品，婴童衣物单独洗涤。</p>
+          </div>
+          <div class="tl-item">
+            <span>2026.09 · 生活方式</span>
+            <strong>阳台洗护区的通风改造</strong>
+            <p>洗衣篮离地、晾衣杆分区、清洁工具集中收纳，久澡婷婷久久婷婷在读者回访中看到，小改造带来的整洁提升十分明显。</p>
+          </div>
+          <div class="tl-item">
+            <span>2026.08 · 使用建议</span>
+            <strong>冷水洗涤比例持续上升</strong>
+            <p>除贴身衣物与病后清洗外，多数日常衣物用冷水程序即可完成清洁，同时减少面料缩水与褪色风险。</p>
+          </div>
+        </div>
+        <aside>
+          <div class="side">
+            <h3>编辑推荐阅读</h3>
+            <ul>
+              <li><a href="#guide">新买的深色牛仔裤怎么洗不褪色</a></li>
+              <li><a href="#guide">梅雨季衣物异味的三步处理</a></li>
+              <li><a href="#goods">温和型洗衣液挑选要点</a></li>
+              <li><a href="#faq">洗衣袋到底该怎么用</a></li>
+              <li><a href="#story">一件白衬衫的三年养护记录</a></li>
+            </ul>
+          </div>
+          <div class="side">
+            <h3>分享这篇内容</h3>
+            <p style="font-size:.86rem;color:var(--ink-soft);margin-bottom:.8rem">把久澡婷婷久久婷婷的洗护方法分享给正在整理衣柜的朋友。</p>
+            <button class="btn btn-ghost" id="copyLink" style="font-size:.82rem;padding:.5rem 1rem">复制页面链接</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 好物 -->
+  <section id="goods" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">SELECT · 好物清单</span>
+        <h2>久澡婷婷久久婷婷的洗护好物清单</h2>
+        <p>不追求复杂，只保留真正高频使用的工具。点击收藏，把清单留在本地浏览器里。</p>
+      </div>
+      <div class="goods">
+        <div class="good">
+          <img src="https://images.unsplash.com/photo-1585837575652-267c041d77d4?auto=format&fit=crop&w=500&q=70" alt="久澡婷婷久久婷婷推荐的温和型洗衣液" loading="lazy" width="500" height="500">
+          <h3>温和型洗衣液</h3>
+          <p>低泡易漂洗，适合日常棉质与混纺衣物，留香克制。</p>
+          <button class="save" data-save>☆ 收藏</button>
+        </div>
+        <div class="good">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=500&q=70" alt="久澡婷婷久久婷婷常备的细网洗衣袋" loading="lazy" width="500" height="500">
+          <h3>细网洗衣袋</h3>
+          <p>保护针织与带装饰衣物，减少勾丝和拉扯变形。</p>
+          <button class="save" data-save>☆ 收藏</button>
+        </div>
+        <div class="good">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=500&q=70" alt="久澡婷婷久久婷婷家中使用的通风洗衣篮" loading="lazy" width="500" height="500">
+          <h3>通风洗衣篮</h3>
+          <p>侧壁透气、可折叠，湿毛巾与换洗衣物分开存放。</p>
+          <button class="save" data-save>☆ 收藏</button>
+        </div>
+        <div class="good">
+          <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=500&q=70" alt="久澡婷婷久久婷婷使用的去渍预处理小刷" loading="lazy" width="500" height="500">
+          <h3>去渍预处理刷</h3>
+          <p>软毛小刷，局部处理领口袖口，不伤织纹。</p>
+          <button class="save" data-save>☆ 收藏</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 养护日志 -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">STORY · 养护日志</span>
+        <h2>把一件衣物穿久一点</h2>
+        <p>久澡婷婷久久婷婷的养护日志，记录真实衣物的洗护过程，也记录那些被认真对待的日常。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=600&q=70" alt="久澡婷婷久久婷婷记录的白衬衫晾晒养护过程" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="meta">白色单品</span>
+            <h3>白衬衫不发黄的三个习惯</h3>
+            <p>穿后及时清洗、避免长时间汗渍停留、晾晒选择通风阴凉处。久澡婷婷久久婷婷建议白色衣物单独洗涤。</p>
+            <div class="card-foot"><span>2026.11.18</span><button class="like-btn" data-like>♡ 157</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=70" alt="久澡婷婷久久婷婷整理的冬季外套除尘护理" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="meta">冬季外套</span>
+            <h3>大衣不必频繁水洗</h3>
+            <p>日常以除尘、通风、局部清洁为主，减少整件水洗次数。久澡婷婷久久婷婷提醒，衣架肩型也影响版型保持。</p>
+            <div class="card-foot"><span>2026.11.09</span><button class="like-btn" data-like>♡ 121</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=600&q=70" alt="久澡婷婷久久婷婷展示的针织衣物平铺晾干方式" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="meta">针织护理</span>
+            <h3>平铺晾干的正确姿势</h3>
+            <p>使用晾衣网或干毛巾垫底，整理肩线与下摆，在通风处阴干。悬挂会拉长织物，久澡婷婷久久婷婷不建议。</p>
+            <div class="card-foot"><span>2026.10.27</span><button class="like-btn" data-like>♡ 108</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ · 常见问答</span>
+        <h2>关于洗护，读者最常问的几件事</h2>
+        <p>以下问题来自久澡婷婷久久婷婷的读者留言整理，答案只针对常见家庭场景。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">衣物多久洗一次比较合适？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>贴身衣物建议每次穿着后清洗；外套与外穿裤装可视情况穿 3 至 5 次后清洁；羊毛与真丝类应减少水洗频率，以通风和局部处理为主。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">洗衣液是不是放得越多越干净？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不是。过量洗涤剂会残留于纤维，导致发硬、泛黄与皮肤不适。按说明用量，结合衣物数量与脏污程度调整即可，浓缩型产品应适当减量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">深色衣物第一次怎么洗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>首次单独冷水短时洗涤，不使用强力漂白类产品，翻面清洗与晾晒，可减少表面摩擦造成的褪色。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">阴雨天衣物有异味怎么办？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>先确认衣物是否彻底干燥，再检查洗衣机筒与门封圈是否清洁。阴干时可使用通风设备辅助，避免湿衣长时间堆叠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">敏感肌家庭如何选择洗涤用品？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>优先成分标注清晰、香精克制的产品，婴童衣物单独洗涤并充分漂洗。新购洗涤用品可先小件试用，观察穿着感受。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <div class="cta">
+    <div class="wrap">
+      <div>
+        <h2>订阅久澡婷婷久久婷婷洗护周札</h2>
+        <p>每周一封，包含当季洗护提醒、面料养护要点与读者问答精选，不打扰，可随时退订。</p>
+      </div>
+      <div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="form-note" id="formNote">我们只发送与洗护相关的内容。</p>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>久澡婷婷久久婷婷</h4>
+        <p style="color:#a9c9da;font-size:.84rem;line-height:1.9">记录衣物与居家的洁净方法，分享可信赖的洗护经验。让每一次清洗都干净、节制、恰到好处。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#guide">洗护指南</a></li>
+          <li><a href="#news">洗护资讯</a></li>
+          <li><a href="#goods">好物清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>洗护主题</h4>
+        <ul>
+          <li><a href="#guide">日常洗涤</a></li>
+          <li><a href="#guide">面料养护</a></li>
+          <li><a href="#guide">局部去渍</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#story">养护日志</a></li>
+          <li><span style="color:#8fb3c6">更新日期：2026.12.03</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久澡婷婷久久婷婷 · 洁净洗护生活内容平台</span>
+      <span>本站内容为洗护经验整理，产品使用请以说明书为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var filters = document.getElementById('filters');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filters.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.getAttribute('data-filter');
+    cards.forEach(function(card){
+      var show = (f === 'all') || (card.getAttribute('data-cat') === f);
+      card.style.display = show ? '' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var text = btn.textContent.replace(/[^\d]/g,'');
+      var num = parseInt(text || '0', 10);
+      num = liked ? num + 1 : Math.max(0, num - 1);
+      btn.textContent = (liked ? '♥ ' : '♡ ') + num;
+      if(liked) showToast('已点赞，感谢支持');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入本地收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(err){ fail(); }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(i){
+        i.classList.remove('open');
+      });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* 站内搜索：真实前端过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var allCards = document.querySelectorAll('#cardGrid .card');
+  searchInput.addEventListener('input', function(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    allCards.forEach(function(card){
+      var txt = card.textContent.toLowerCase();
+      var match = !kw || txt.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    if(kw && visible === 0){
+      showToast('没有匹配的洗护内容，试试「去渍」「羊毛」');
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formNote.textContent = '请输入有效的邮箱地址后再订阅。';
+      formNote.style.color = '#c0623a';
+      subEmail.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，周札将在下一次发送时送达。';
+    formNote.style.color = '#2a5f7f';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注久澡婷婷久久婷婷');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 460) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "久澡婷婷久久婷婷",
+  "alternateName": "久澡婷婷久久婷婷洗护生活",
+  "url": "https://example.com/",
+  "description": "久澡婷婷久久婷婷，记录衣物洗涤、家居清洁、面料养护与洗护好物的家庭洁净生活指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "久澡婷婷久久婷婷",
+    "description": "洁净洗护生活方式内容平台"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
